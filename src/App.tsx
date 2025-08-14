@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import confetti from "canvas-confetti";
 
@@ -284,7 +284,9 @@ export default function BirthdayGreetingApp() {
         await navigator.clipboard.writeText(`${text}\n${window.location.href}`);
         alert("Посилання скопійовано у буфер обміну! 💌");
       }
-    } catch {}
+    } catch {
+      console.log("fvni");
+    }
   };
 
   const nextCats = () => setCatIndex((i) => (i + 1) % CAT_GIFS.length);
